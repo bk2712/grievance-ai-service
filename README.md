@@ -1,3 +1,14 @@
+---
+title: Govt Grievance AI
+emoji: 🧭
+colorFrom: indigo
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+---
+
 # Grievance AI Service
 
 FastAPI microservice that classifies citizen grievances into:
